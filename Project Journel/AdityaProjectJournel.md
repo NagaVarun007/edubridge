@@ -1,0 +1,15 @@
+Sprint 1: 1
+
+•⁠  ⁠Weekly Scrum Report *
+
+What tasks did I work on / complete?
+  1. Gone through the project requirement expectations.
+  2. Decide what tools and platforms we will use for the project.
+What am I planning to work on next?
+  1. Prepare proper project Requirement Document.
+  2. Learn to set up the database and revise SQL Commands.
+What tasks are blocked waiting on another team member?
+  None
+Select one of the XP Core Values and keep a journal of how the team kept these values throughout the project.
+"Feedback": We have started giving feedback to each other if required.
+"Communication": The team is following the weekly scrum call regularly and communicating effectively through WhatsApp.
