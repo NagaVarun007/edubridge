@@ -18,3 +18,20 @@
 “DESIGN” : Brainstorming different designs and trying out different things helped us attain better results.
 
 - Weekly Scrum Report
+# *Sprint 2:*
+
+*What tasks did Varun work on / complete?*
+ What tasks did I work on / complete?
+    1. Reseach Front-End Options, Learning Front-end options
+    2. Discussing of Code Design
+
+*What is Varun planning to work on next?*
+
+•⁠  ⁠Learning ReactJs, MaterialUI
+
+*What tasks are blocked waiting on another team member?*
+
+•⁠  ⁠None at this time.
+
+*XP Core Value applied:*
+“FEEDBACK” : Regular meetings assured us with feedback from each team member which indirectly helped in achieving good output.
