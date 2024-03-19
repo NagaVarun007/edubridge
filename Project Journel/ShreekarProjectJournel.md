@@ -18,3 +18,17 @@
 “DESIGN” : Brainstorming on the Tech Stack requirement and Deployment.
 
 •⁠  ⁠Weekly Scrum Report
+
+Sprint 2: 1
+
+Weekly Scrum Report
+  - What tasks did I work on / complete?
+    1. Database Schema
+    2. Setting up the Development Environment - NodeJs, ReactJS and MongoDb
+    3. Brainstormed the Wireframes and UI functionalities.
+  - What am I planning to work on next?
+    1. Work on the UML diagram and plan the architecture diagram
+  - What tasks are blocked waiting on another team member?
+    1. None
+Select one of the XP Core Values and keep a journal of how the team kept these values throughout the project.
+  "COMMUNICATION" : The team made sure to meet once a week and sent updates through WhatsApp and Google meet.
