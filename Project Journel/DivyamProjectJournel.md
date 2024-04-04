@@ -38,3 +38,26 @@
 **XP Core Value applied:**
 
 - Simplicity: The team focused on avoiding unnecessary complexity.
+
+# *Sprint 3:*
+
+*What tasks did Divyam work on / complete?*
+
+•⁠  ⁠Created data models for Students, Faculty, Courses, and Admin.
+•⁠  ⁠Set up a MongoDB cluster and established a connection with the Node.js application.
+•⁠  ⁠Exposed endpoints for administrators to manage courses and students.
+•⁠  ⁠Populated the database with fake data for testing and validation.
+
+*What is Divyam planning to work on next?*
+
+•⁠  ⁠Create endpoints for various interactions with courses, students, and faculty.
+•⁠  ⁠Decouple the Assignment and Quiz from the course structure.
+•⁠  ⁠Implement assignment and quiz submission functionalities, including grading.
+
+*What tasks are blocked waiting on another team member?*
+
+•⁠  ⁠The existing schema doesn't effectively support Assignment and Quiz, requiring adjustments.
+
+*XP Core Value applied:*
+
+•⁠  ⁠Simplicity: The team focused on avoiding unnecessary complexity.
