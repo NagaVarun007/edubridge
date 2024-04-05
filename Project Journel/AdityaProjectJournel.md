@@ -29,3 +29,21 @@ What tasks are blocked waiting on another team member?
 Select one of the XP Core Values and keep a journal of how the team kept these values throughout the project.
 "Feedback": Constantly giving feedback to each other if required during scrum call.
 "Communication": The team is following the weekly scrum call regularly and communicating effectively through WhatsApp.
+
+Sprint 3: 1
+
+•⁠  ⁠Weekly Scrum Report *
+What tasks did I work on / complete?
+  1. Completed creating UML  diagrams.
+  2. successfully created MongoDB cluster.
+What am I planning to work on next?
+  1. Creating endpoints for the faculty, semester, Courses.
+  2. creating MongoDB cluster.
+What tasks are blocked waiting on another team member?
+  None.
+
+Select one of the XP Core Values and keep a journal of how the team kept these values throughout the project.
+
+"Feedback": Constantly giving feedback to each other if required during scrum call.
+
+"Communication": The team is following the weekly scrum call regularly and communicating effectively through WhatsApp.
