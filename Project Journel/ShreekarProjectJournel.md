@@ -32,3 +32,15 @@ Weekly Scrum Report
     1. None
 Select one of the XP Core Values and keep a journal of how the team kept these values throughout the project.
   "COMMUNICATION" : The team made sure to meet once a week and sent updates through WhatsApp and Google meet.
+
+  Sprint 3: 1
+Weekly Scrum Report
+    - What tasks did I work on / complete?
+        1. Create the Wireframe for Admin Dashboard UI
+        1. Create UML Architecture Diagram .
+    - What am I planning to work on next?
+        1. Create the Admin Module.
+    - What tasks are blocked waiting on another team member?
+        1. None
+ - Select one of the XP Core Values and keep a journal of how the team kept these values throughout the project.
+    "COMMUNICATION": Due to midterms, in-person meeting was called off but I ensured to keep in touch with the team constantly over zoom calls.
