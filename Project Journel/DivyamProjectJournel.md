@@ -61,3 +61,23 @@
 *XP Core Value applied:*
 
 •⁠  ⁠Simplicity: The team focused on avoiding unnecessary complexity.
+
+# *Sprint 4:*
+
+*What tasks did Divyam work on / complete?*
+
+•⁠  ⁠Created data models for the Notices.
+•⁠  ⁠Created endpoints for the Notice related interaction.
+•⁠  ⁠Populated the database with updated schema and tested all the API.
+
+*What is Divyam planning to work on next?*
+
+•⁠  Verifying the integration done
+
+*What tasks are blocked waiting on another team member?*
+
+•⁠  ⁠None at this moment
+
+*XP Core Value applied:*
+
+•⁠  ⁠Simplicity: The team focused on avoiding unnecessary complexity.
