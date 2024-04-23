@@ -53,3 +53,22 @@ Select one of the XP Core Values and keep a journal of how the team kept these v
 "Feedback": Constantly giving feedback to each other if required during scrum call.
 
 "Communication": The team is following the weekly scrum call regularly and communicating effectively through WhatsApp.
+
+# *Sprint 4:*
+
+*What tasks did Varun work on / complete?*
+ What tasks did I work on / complete?
+    1. Creating the frontend pages in React for Student Module Frontend
+    2. Integrated with Backend Code
+
+
+*What is Varun planning to work on next?*
+
+•⁠  ⁠Developiong design and creation of Teacher module pages
+
+*What tasks are blocked waiting on another team member?*
+
+•⁠  ⁠None at this time.
+
+*XP Core Value applied:*
+“Communication” : Team met regularly to be on same page and communicated to cover all functionality
