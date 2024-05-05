@@ -81,3 +81,24 @@
 *XP Core Value applied:*
 
 •⁠  ⁠Simplicity: The team focused on avoiding unnecessary complexity.
+
+# *Sprint 5:*
+
+*What tasks did Divyam work on / complete?*
+
+•⁠  Verifying all the functionality
+•⁠  Verifying the integration done
+•⁠  Learning about cloud deployment
+
+*What is Divyam planning to work on next?*
+
+•⁠  Testing all the functionality
+•⁠  Creating the documentation 
+
+*What tasks are blocked waiting on another team member?*
+
+•⁠  ⁠None at this moment
+
+*XP Core Value applied:*
+
+•⁠  ⁠Simplicity: The team focused on avoiding unnecessary complexity.
