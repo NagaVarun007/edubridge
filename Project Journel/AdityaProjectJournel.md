@@ -68,3 +68,21 @@ Select one of the XP Core Values and keep a journal of how the team kept these v
 "Feedback": Constantly giving feedback to each other if required during scrum call.
 
 "Communication": The team is following the weekly scrum call regularly and communicating effectively through WhatsApp.
+
+Sprint 5: 1
+
+•⁠  ⁠Weekly Scrum Report *
+What tasks did I work on / complete?
+  1. Done verifying the integration done.
+  2. Updated All Documentation.
+What am I planning to work on next?
+  1. Test Application and Prepare for presentation.
+
+What tasks are blocked waiting on another team member?
+  None.
+
+Select one of the XP Core Values and keep a journal of how the team kept these values throughout the project.
+
+"Feedback": Constantly giving feedback to each other if required during scrum call.
+
+"Communication": The team is following the weekly scrum call regularly and communicating effectively through WhatsApp.
