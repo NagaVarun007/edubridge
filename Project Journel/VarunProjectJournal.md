@@ -72,3 +72,22 @@ Select one of the XP Core Values and keep a journal of how the team kept these v
 
 *XP Core Value applied:*
 “Communication” : Team met regularly to be on same page and communicated to cover all functionality
+
+# *Sprint 5:*
+
+*What tasks did Varun work on / complete?*
+ What tasks did I work on / complete?
+    1. Completed UI modules student,added styling to pages, connected to backend
+    2. Researched about deploying on Cloud
+    3. Tested each and every flow in Student,Admin and fixed bugs encountered
+
+*What is Varun planning to work on next?*
+
+•⁠  ⁠Testing Complete requirements on UI, fixing Flow
+
+*What tasks are blocked waiting on another team member?*
+
+•⁠  ⁠None at this time.
+
+*XP Core Value applied:*
+“FEEDBACK” : Regular meetings assured us with feedback from each team member which indirectly helped in achieving good output.
