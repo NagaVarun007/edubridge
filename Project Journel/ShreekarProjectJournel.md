@@ -56,3 +56,17 @@ Weekly Scrum Report
         1. None
  - Select one of the XP Core Values and keep a journal of how the team kept these values throughout the project.
     "COMMUNICATION": Due to midterms, in-person meeting was called off but I ensured to keep in touch with the team constantly over zoom calls.
+
+Sprint 5: 1
+Weekly Scrum Report
+    - What tasks did I work on / complete?
+        1. Created the AWS IAM role.
+        2. Configured the MongoDb Atlas cloud.
+        3. Created EC2 instance and configured launch template for ALG.
+        4. Deployed the NodeJs backend folder in Ec2 instance.
+    - What am I planning to work on next?
+        1. Work on Testing the deployment application.
+    - What tasks are blocked waiting on another team member?
+        1. None
+ - Select one of the XP Core Values and keep a journal of how the team kept these values throughout the project.
+    "COMMUNICATION": Due to midterms, in-person meeting was called off but I ensured to keep in touch with the team constantly over zoom calls.
