@@ -1,0 +1,8 @@
+-sudo apt update
+-sudo apt install nginx 
+-git clone https://github.com/Skillz619/Lms-Deploy
+-curl -fsSL https://rpm.nodesource.com/setup_18.x | sudo bash -
+-sudo yum install -y nodejs
+-cd backend
+-npm i
+-npm start

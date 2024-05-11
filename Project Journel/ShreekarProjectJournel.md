@@ -70,3 +70,14 @@ Weekly Scrum Report
         1. None
  - Select one of the XP Core Values and keep a journal of how the team kept these values throughout the project.
     "COMMUNICATION": Due to midterms, in-person meeting was called off but I ensured to keep in touch with the team constantly over zoom calls.
+
+Sprint 6: 1
+Weekly Scrum Report
+    - What tasks did I work on / complete?
+        1. Created Ec2 deployment script
+        2. Tested the NodeJs backend folder in Ec2 instance.
+        3. Configured the exposed port and public ip link in the .env file.
+    - What tasks are blocked waiting on another team member?
+        1. None
+ - Select one of the XP Core Values and keep a journal of how the team kept these values throughout the project.
+    "COMMUNICATION": Due to midterms, in-person meeting was called off but I ensured to keep in touch with the team constantly over zoom calls.
