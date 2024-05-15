@@ -24,7 +24,7 @@ An overview of the project structure. For example:
 | Divyam Savsaviya | Backend planning and architecture, meticulously crafting schemas for students, courses, and admin functionalities. Led testing efforts and coordinated task delegation within the team. Actively collaborated with team members to ensure seamless integration of backend components. Coordinated project tasks and effective communication.|
 | Pawan Aditya Man | worked on creating UML diagrams and worked on backed for creating endpoints for faculty, course and also tested the endpoints for Admin and course. Created the collections on postman with all the listed APIs and also worked for Integrating frontend and backend.
 | Naga Varun Bathina | worked on front end architecture, sign-up, login ui. Integration, with backend. The home page,Grading Assignments, creating Assignments, create Subject, Teacher and assisted in Cloud deployment and read-me file|
-| Shreekar Kolanu | Worked on the Frontend, schemas and routes for creating Announcements,Quiz and deployment of the project with auto-scaling & load-balancer in EC2.|
+| Shreekar Kolanu | Worked on the Frontend, schemas and architecture. Routing multiple components for creating student and teacher modules and adding features like Announcements,Quiz etc and application deployment of the project with auto-scaling & load-balancer in Aws cloud EC2.|
 
 
 
